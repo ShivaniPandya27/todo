@@ -6,6 +6,8 @@ body {
 
 .app {
   display: flex;
+  flex-direction: column;
+  gap: 20px;
   justify-content: center;
   align-items: center;
   height: 100vh;
@@ -39,7 +41,7 @@ body {
   border: 1px solid #ccc;
 }
 
-.input-group button {
+.input-group button, .counerBtn {
   padding: 10px 15px;
   border: none;
   background: #4caf50;
