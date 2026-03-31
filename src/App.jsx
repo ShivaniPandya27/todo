@@ -3,6 +3,7 @@ import "./App.css";
 import UserInput from "./componnts/UserInput";
 import Counter from "./componnts/Counter";
 import ToDo from "./componnts/ToDo";
+import ApIIntegration from "./componnts/APIIntegration";
 
 function App() {
 
@@ -18,6 +19,10 @@ function App() {
 
       <div className="card">
         <Counter />
+      </div>
+
+      <div className="card">
+        <ApIIntegration />
       </div>
     </div>
   );
